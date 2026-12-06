@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Under Construction | Trial Version | Insight Star Interior Decoration LLC</title>
+<meta name="description" content="The Insight Star Interior Decoration LLC website is a trial version and is still under construction. Details and images will be updated.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#10100e">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#10100e;--gold:#d6c5a7;--gold2:#f1d39c;--text:#f3efe7;--muted:#c9c3b6;--line:rgba(214,197,167,.35)}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans',Arial,sans-serif;line-height:1.7;overflow-x:hidden;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+a{color:inherit}
+/* background */
+.bg{position:fixed;inset:0;z-index:-3;overflow:hidden;background:radial-gradient(ellipse at 50% 25%,#2d2a21 0%,#10100e 62%)}
+.bg:before{content:"";position:absolute;left:-50%;right:-50%;top:35%;bottom:-60%;background-image:linear-gradient(rgba(214,197,167,.16) 1px,transparent 1px),linear-gradient(90deg,rgba(214,197,167,.16) 1px,transparent 1px);background-size:54px 54px;transform:perspective(500px) rotateX(62deg);animation:gridMove 4s linear infinite;mask-image:linear-gradient(transparent,#000 35%)}
+@keyframes gridMove{to{background-position:0 54px}}
+.scan{position:fixed;left:0;right:0;top:0;height:2px;z-index:-2;background:linear-gradient(90deg,transparent,var(--gold2),transparent);opacity:.45;animation:scan 6s linear infinite}
+@keyframes scan{to{transform:translateY(100vh)}}
+.orb{position:fixed;z-index:-2;border-radius:50%;filter:blur(60px);opacity:.35;animation:float 12s ease-in-out infinite alternate}
+.orb.a{width:340px;height:340px;left:-90px;top:12%;background:#b69a68}.orb.b{width:280px;height:280px;right:-80px;top:48%;background:#6d5a38;animation-delay:-5s}
+@keyframes float{to{transform:translate(40px,-50px) scale(1.15)}}
+.dust{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.dust i{position:absolute;bottom:-10px;width:3px;height:3px;border-radius:50%;background:var(--gold2);box-shadow:0 0 8px var(--gold2);opacity:0;animation:rise linear infinite}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.8}100%{transform:translateY(-105vh) translateX(30px);opacity:0}}
+/* top bar */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;width:min(1100px,calc(100% - 36px));margin:0 auto;padding:22px 0}
+.back{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;border:1px solid var(--line);color:var(--gold);text-decoration:none;font-size:12px;letter-spacing:.15em;text-transform:uppercase;font-weight:600;transition:.3s;backdrop-filter:blur(6px)}
+.back:hover{background:var(--gold);color:var(--bg)}
+.mark{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);text-align:right;line-height:1.5}
+/* hazard bar */
+.hazard{height:14px;background:repeating-linear-gradient(-45deg,#f2c14e 0 18px,#14130f 18px 36px);background-size:51px 100%;animation:haz 1.2s linear infinite;box-shadow:0 0 24px rgba(242,193,78,.35);border-block:1px solid rgba(0,0,0,.5)}
+@keyframes haz{to{background-position:51px 0}}
+/* hero */
+.hero{width:min(1100px,calc(100% - 36px));margin:0 auto;text-align:center;padding:38px 0 0}
+.tag{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);padding:8px 16px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);background:rgba(23,23,20,.6)}
+.tag i{width:8px;height:8px;border-radius:50%;background:#f2c14e;box-shadow:0 0 0 0 rgba(242,193,78,.7);animation:pulse 1.6s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(242,193,78,0)}100%{box-shadow:0 0 0 0 rgba(242,193,78,0)}}
+h1{margin:22px 0 10px;font:400 clamp(44px,10vw,118px)/.98 'Playfair Display',Georgia,serif;letter-spacing:-.04em;color:var(--gold);background:linear-gradient(100deg,#f3efe7 20%,#d6b77d 45%,#f3efe7 70%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shine 5s linear infinite}
+@keyframes shine{to{background-position:-220% 0}}
+.sub{max-width:620px;margin:0 auto;color:var(--muted);font-size:17px}
+/* 3D scene */
+.stage{perspective:1300px;width:min(760px,100%);margin:10px auto 0;position:relative}
+.tilt{transform-style:preserve-3d;transform:rotateX(calc(10deg + var(--rx,0deg))) rotateY(var(--ry,0deg));transition:transform .25s ease-out}
+.sway{transform-style:preserve-3d;animation:sway 12s ease-in-out infinite alternate;position:relative}
+@keyframes sway{from{transform:rotateY(-13deg)}to{transform:rotateY(13deg)}}
+.ring{position:absolute;left:50%;top:62%;width:86%;aspect-ratio:1;border-radius:50%;border:1px dashed rgba(214,197,167,.45);transform:translate(-50%,-50%) rotateX(72deg);animation:ringSpin 20s linear infinite;pointer-events:none}
+.ring.r2{width:64%;border-style:solid;border-color:rgba(241,211,156,.3);animation-duration:14s;animation-direction:reverse}
+@keyframes ringSpin{to{transform:translate(-50%,-50%) rotateX(72deg) rotateZ(360deg)}}
+#site{position:relative;display:block;width:100%;height:auto;transform:translateZ(40px);filter:drop-shadow(0 18px 30px rgba(0,0,0,.55)) drop-shadow(0 0 22px rgba(214,197,167,.18));overflow:visible}
+.ground{fill:#1b1a16;stroke:rgba(214,197,167,.4);stroke-width:1}.slabL{fill:#14140f}.slabR{fill:#0c0c0a}
+.gl{stroke:rgba(214,197,167,.17);stroke-width:.7}
+.fl{fill:#35322a}.fr{fill:#221f1a}.ft{fill:#dccbab}.mt{fill:#8b7a56}.mtl{fill:#6b5d3f}.mtr{fill:#4d4330}
+.fl,.fr,.ft,.mt,.mtl,.mtr{stroke:rgba(214,197,167,.75);stroke-width:.8;stroke-linejoin:round}
+.win{fill:rgba(241,211,156,.16);stroke:rgba(241,211,156,.55);stroke-width:.5}
+.win.lit{fill:rgba(241,211,156,.8);animation:flick 2.6s ease-in-out infinite alternate}
+@keyframes flick{from{opacity:.45}to{opacity:1}}
+.floor{animation:floorUp 11s cubic-bezier(.2,.8,.2,1) infinite both}
+@keyframes floorUp{0%{opacity:0;transform:translateY(-50px)}9%{opacity:1;transform:translateY(0)}86%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+.mast{stroke:#d6c5a7;stroke-width:1;fill:none}.jibl{stroke:#f2c14e;stroke-width:2;fill:none;stroke-linecap:round}.cab{fill:#f2c14e;stroke:#14130f;stroke-width:.8}.cw{fill:#4d4330;stroke:#d6c5a7;stroke-width:.8}
+.jib{animation:jib 9s ease-in-out infinite alternate}
+@keyframes jib{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
+.pend{animation:pend 3.2s ease-in-out infinite alternate}
+@keyframes pend{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+.cable{stroke:#d6c5a7;stroke-width:1}.load{fill:#f2c14e;stroke:#14130f;stroke-width:1}.loadstripe{stroke:#14130f;stroke-width:2}
+.beacon{fill:#ff4a3d;animation:blink 1s steps(2) infinite;filter:drop-shadow(0 0 6px #ff4a3d)}
+@keyframes blink{50%{opacity:.15}}
+.ledge{fill:#d6c5a7;stroke:#14130f;stroke-width:.8;opacity:.95}.rail{stroke:#f2c14e;stroke-width:1.2;fill:none}
+/* workers */
+.walkg{animation:walk var(--t,7s) ease-in-out infinite alternate}
+@keyframes walk{to{transform:translate(var(--dx),var(--dy))}}
+.lg{stroke:#2a2822;stroke-width:3;stroke-linecap:round;transform-box:fill-box;transform-origin:50% 0}
+.l1{animation:step .45s ease-in-out infinite alternate}.l2{animation:step .45s ease-in-out infinite alternate-reverse}
+@keyframes step{from{transform:rotate(-26deg)}to{transform:rotate(26deg)}}
+.still .lg{animation:none}
+.bd{fill:#e0a23a;stroke:#14130f;stroke-width:.8}.vest{stroke:#fff3c9;stroke-width:1.2}
+.hd{fill:#e2b58f}.ht{fill:#f4c542;stroke:#14130f;stroke-width:.7}
+.armg{transform-box:fill-box;transform-origin:0 0;animation:armS .45s ease-in-out infinite alternate}
+@keyframes armS{from{transform:rotate(-24deg)}to{transform:rotate(24deg)}}
+.ar{stroke:#e2b58f;stroke-width:2.6;stroke-linecap:round}.hm{fill:#9b9585;stroke:#14130f;stroke-width:.6}
+.hammer .armg{animation:hit .5s ease-in infinite alternate}
+@keyframes hit{from{transform:rotate(-80deg)}to{transform:rotate(30deg)}}
+.carry .armg{animation:none}.beam{stroke:#9b9585;stroke-width:3.2;stroke-linecap:round}
+.shadow{fill:rgba(0,0,0,.45)}
+.spark{fill:#ffd36b;animation:spark .5s ease-out infinite}.spark:nth-of-type(2){animation-delay:.12s}.spark:nth-of-type(3){animation-delay:.25s}
+@keyframes spark{0%{opacity:0;transform:translate(0,0) scale(1)}30%{opacity:1}100%{opacity:0;transform:translate(10px,-14px) scale(.3)}}
+/* ticker */
+.ticker{overflow:hidden;white-space:nowrap;border-block:1px solid var(--line);margin:34px 0 0;background:rgba(23,23,20,.55)}
+.ticker div{display:inline-block;padding:13px 0;animation:tick 26s linear infinite;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.ticker b{color:#f2c14e;padding:0 18px}
+@keyframes tick{to{transform:translateX(-50%)}}
+/* cards */
+.cards{width:min(1100px,calc(100% - 36px));margin:60px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{position:relative;padding:28px 24px;background:linear-gradient(150deg,rgba(243,239,231,.09),rgba(243,239,231,.025));border:1px solid var(--line);backdrop-filter:blur(8px);overflow:hidden;transition:transform .4s,border-color .4s}
+.card:hover{transform:translateY(-6px);border-color:var(--gold2)}
+.card:before{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,rgba(241,211,156,.13) 50%,transparent 60%);transform:translateX(-120%);animation:sweep 5s ease-in-out infinite}
+@keyframes sweep{60%,100%{transform:translateX(120%)}}
+.card .no{font:italic 15px 'Playfair Display',serif;color:var(--gold2)}
+.card h2{font:400 26px 'Playfair Display',Georgia,serif;margin:10px 0 10px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.contact{width:min(1100px,calc(100% - 36px));margin:22px auto 0;padding:28px;border:1px solid var(--gold);text-align:center;background:rgba(23,23,20,.6)}
+.contact p{margin:0 0 16px;color:var(--muted)}
+.contact a.l{color:var(--gold2);text-underline-offset:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:14px 26px;border:1px solid var(--gold);color:var(--gold);text-decoration:none;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;transition:.3s}
+.btn:hover{background:var(--gold);color:var(--bg)}
+.foot{text-align:center;color:#8f8a80;font-size:12px;padding:40px 18px 50px}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s ease}.reveal.in{opacity:1;transform:none}
+@media(max-width:800px){.cards{grid-template-columns:1fr}.mark{display:none}.sub{font-size:15px}.ring{top:58%}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.dust,.scan{display:none}}
+</style>
+</head>
+<body>
+<div class="bg"></div><div class="scan"></div><div class="orb a"></div><div class="orb b"></div><div class="dust" id="dust" aria-hidden="true"></div>
+
+<div class="top">
+ <a class="back" href="index.html">&larr; Back to website</a>
+ <div class="mark">Insight Star<br>Interior Decoration LLC</div>
+</div>
+<div class="hazard" aria-hidden="true"></div>
+
+<main>
+ <section class="hero">
+  <span class="tag"><i></i>Trial version &middot; Live build in progress</span>
+  <h1>Under<br>Construction</h1>
+  <p class="sub">We are still building this website. Move your mouse (or drag your finger) to look around the site.</p>
+
+  <div class="stage" id="stage">
+   <div class="tilt" id="tilt"><div class="sway">
+    <div class="ring"></div><div class="ring r2"></div>
+    <svg id="site" viewBox="0 0 600 440" role="img" aria-label="A 3D construction site where workers build a modern building while a crane lifts materials"></svg>
+   </div></div>
+  </div>
+ </section>
+
+ <div class="ticker" aria-hidden="true"><div>
+  <span>Trial version<b>&#9670;</b>Under construction<b>&#9670;</b>Details will be updated<b>&#9670;</b>Real project photos coming soon<b>&#9670;</b></span><span>Trial version<b>&#9670;</b>Under construction<b>&#9670;</b>Details will be updated<b>&#9670;</b>Real project photos coming soon<b>&#9670;</b></span><span>Trial version<b>&#9670;</b>Under construction<b>&#9670;</b>Details will be updated<b>&#9670;</b>Real project photos coming soon<b>&#9670;</b></span><span>Trial version<b>&#9670;</b>Under construction<b>&#9670;</b>Details will be updated<b>&#9670;</b>Real project photos coming soon<b>&#9670;</b></span>
+ </div></div>
+
+ <section class="cards">
+  <article class="card reveal"><span class="no">01</span><h2>Trial version</h2><p>This website is a trial version, developed with the approval of Insight Star Interior Decoration LLC. We are testing the design and content before the final launch.</p></article>
+  <article class="card reveal"><span class="no">02</span><h2>Still being built</h2><p>Sections, text, numbers and details may change or be incomplete while development continues.</p></article>
+  <article class="card reveal"><span class="no">03</span><h2>Sample images</h2><p>Some photos are sample images and will be replaced with real project photos. Nothing here is a formal offer or quotation.</p></article>
+ </section>
+
+ <section class="contact reveal">
+  <p>For enquiries, please contact us at <a class="l" href="mailto:sales@insightstarinterior.com">sales@insightstarinterior.com</a>, call <a class="l" href="tel:+97142689980">+971 4 268 9980</a>, or message us on WhatsApp.</p>
+  <a class="btn" href="https://wa.me/971586095798" target="_blank" rel="noopener">WhatsApp 💬</a>
+ </section>
+</main>
+<div class="foot">&copy; <span id="yr">2026</span> Insight Star Interior Decoration LLC &middot; Trial version, under construction</div>
+
+<script>
+(()=>{
+ const rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ document.getElementById('yr').textContent=new Date().getFullYear();
+ /* ---------- isometric construction scene ---------- */
+ const U=34,OX=300,OY=170;
+ const P=(x,y,z)=>[OX+(x-y)*U*.866,OY+(x+y)*U*.5-z*U*.95];
+ const pt=a=>a.map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join(' ');
+ const box=(x0,y0,w,d,z0,z1,c)=>{
+  const L=[P(x0,y0+d,z0),P(x0+w,y0+d,z0),P(x0+w,y0+d,z1),P(x0,y0+d,z1)];
+  const R=[P(x0+w,y0,z0),P(x0+w,y0+d,z0),P(x0+w,y0+d,z1),P(x0+w,y0,z1)];
+  const T=[P(x0,y0,z1),P(x0+w,y0,z1),P(x0+w,y0+d,z1),P(x0,y0+d,z1)];
+  const k=c||['fl','fr','ft'];
+  return `<polygon class="${k[0]}" points="${pt(L)}"/><polygon class="${k[1]}" points="${pt(R)}"/><polygon class="${k[2]}" points="${pt(T)}"/>`;
+ };
+ const ln=(a,b,c)=>`<line class="${c}" x1="${a[0].toFixed(1)}" y1="${a[1].toFixed(1)}" x2="${b[0].toFixed(1)}" y2="${b[1].toFixed(1)}"/>`;
+ let h='';
+ /* ground */
+ h+=`<polygon class="ground" points="${pt([P(-1,-1,0),P(7,-1,0),P(7,7,0),P(-1,7,0)])}"/>`;
+ h+=`<polygon class="slabL" points="${pt([P(-1,7,0),P(7,7,0),P(7,7,-.45),P(-1,7,-.45)])}"/><polygon class="slabR" points="${pt([P(7,-1,0),P(7,7,0),P(7,7,-.45),P(7,-1,-.45)])}"/>`;
+ for(let i=0;i<=8;i++){h+=ln(P(-1+i,-1,0),P(-1+i,7,0),'gl')+ln(P(-1,-1+i,0),P(7,-1+i,0),'gl');}
+ /* materials */
+ h+=box(5.1,4.9,.9,.9,0,.45,['mtl','mtr','mt'])+box(5.2,5.9,.8,.8,0,.3,['mtl','mtr','mt'])+box(0,0,.7,.7,0,.5,['mtl','mtr','mt']);
+ /* crane */
+ const B=P(6,.2,0),T=P(6,.2,6.6),J=P(2.2,.2,6.6),C=P(7.4,.2,6.6),Pk=[T[0],T[1]-34];
+ h+=`<g>${box(5.6,-.2,.8,.8,0,.35,['mtl','mtr','mt'])}`;
+ for(let k=0;k<14;k++){const y1=B[1]+(T[1]-B[1])*k/14,y2=B[1]+(T[1]-B[1])*(k+1)/14;h+=`<line class="mast" x1="${B[0]-7}" y1="${y1}" x2="${B[0]+7}" y2="${y2}"/><line class="mast" x1="${B[0]+7}" y1="${y1}" x2="${B[0]-7}" y2="${y2}" opacity=".45"/>`;}
+ h+=`<line class="mast" x1="${B[0]-7}" y1="${B[1]}" x2="${T[0]-7}" y2="${T[1]}"/><line class="mast" x1="${B[0]+7}" y1="${B[1]}" x2="${T[0]+7}" y2="${T[1]}"/></g>`;
+ const M=[T[0]+(J[0]-T[0])*.62,T[1]+(J[1]-T[1])*.62];
+ h+=`<g class="jib" style="transform-origin:${T[0]}px ${T[1]}px">
+  <line class="jibl" x1="${J[0]}" y1="${J[1]}" x2="${C[0]}" y2="${C[1]}"/>
+  <line class="jibl" x1="${Pk[0]}" y1="${Pk[1]}" x2="${J[0]}" y2="${J[1]}" stroke-width="1" opacity=".8"/>
+  <line class="jibl" x1="${Pk[0]}" y1="${Pk[1]}" x2="${C[0]}" y2="${C[1]}" stroke-width="1" opacity=".8"/>
+  <line class="jibl" x1="${T[0]}" y1="${T[1]}" x2="${Pk[0]}" y2="${Pk[1]}" stroke-width="1.4"/>
+  <rect class="cab" x="${T[0]-7}" y="${T[1]-5}" width="14" height="10" rx="2"/>
+  <rect class="cw" x="${C[0]-12}" y="${C[1]-3}" width="16" height="12"/>
+  <circle class="beacon" cx="${Pk[0]}" cy="${Pk[1]-3}" r="3"/>
+  <g class="pend" style="transform-origin:${M[0]}px ${M[1]}px">
+   <line class="cable" x1="${M[0]}" y1="${M[1]}" x2="${M[0]}" y2="${M[1]+78}"/>
+   <rect class="load" x="${M[0]-15}" y="${M[1]+78}" width="30" height="15"/>
+   <line class="loadstripe" x1="${M[0]-6}" y1="${M[1]+78}" x2="${M[0]-12}" y2="${M[1]+93}"/><line class="loadstripe" x1="${M[0]+6}" y1="${M[1]+78}" x2="${M[0]}" y2="${M[1]+93}"/><line class="loadstripe" x1="${M[0]+18}" y1="${M[1]+78}" x2="${M[0]+12}" y2="${M[1]+93}"/>
+  </g></g>`;
+ /* building floors */
+ for(let i=0;i<4;i++){
+  const z0=i*1.1,z1=z0+1.1,x0=1,y0=1,w=3,d=3;
+  let s=`<g class="floor" style="animation-delay:${(i*1.3).toFixed(1)}s">`+box(x0,y0,w,d,z0,z1);
+  for(let k=0;k<3;k++){const a=.12+k*.3,b=a+.2;
+   s+=`<polygon class="win${(i+k)%2?' lit':''}" points="${pt([P(x0+a*w,y0+d,z0+.28),P(x0+b*w,y0+d,z0+.28),P(x0+b*w,y0+d,z0+.8),P(x0+a*w,y0+d,z0+.8)])}"/>`;
+   s+=`<polygon class="win${(i+k)%2?'':' lit'}" points="${pt([P(x0+w,y0+a*d,z0+.28),P(x0+w,y0+b*d,z0+.28),P(x0+w,y0+b*d,z0+.8),P(x0+w,y0+a*d,z0+.8)])}"/>`;}
+  if(i===3){const a=P(2.5,2.5,z1);s+=`<line class="jibl" x1="${a[0]}" y1="${a[1]}" x2="${a[0]}" y2="${a[1]-34}"/><circle class="beacon" cx="${a[0]}" cy="${a[1]-36}" r="2.6"/>`;}
+  h+=s+'</g>';
+ }
+ /* scaffold ledge */
+ h+=`<g class="floor" style="animation-delay:2.4s"><polygon class="ledge" points="${pt([P(4,1,2.2),P(4.7,1,2.2),P(4.7,4,2.2),P(4,4,2.2)])}"/>`+
+  ln(P(4.7,1,2.2),P(4.7,1,0),'rail')+ln(P(4.7,4,2.2),P(4.7,4,0),'rail')+ln(P(4.7,2.5,2.2),P(4.7,2.5,0),'rail')+
+  ln(P(4.7,1,3),P(4.7,4,3),'rail')+ln(P(4.7,1,3),P(4.7,1,2.2),'rail')+ln(P(4.7,4,3),P(4.7,4,2.2),'rail')+'</g>';
+ /* workers */
+ const W=(cls,hammer)=>`<g class="wk ${cls}"><line class="lg l1" x1="0" y1="-12" x2="-3" y2="0"/><line class="lg l2" x1="0" y1="-12" x2="3" y2="0"/><rect class="bd" x="-4.5" y="-25" width="9" height="14" rx="2"/><line class="vest" x1="-4.5" y1="-18" x2="4.5" y2="-18"/><g class="armg"><line class="ar" x1="0" y1="-22" x2="7" y2="-14"/>${hammer?'<rect class="hm" x="5" y="-19" width="8" height="4" rx="1"/>':''}</g><circle class="hd" cx="0" cy="-29" r="4"/><path class="ht" d="M-5.5 -29.5 A5.5 5.5 0 0 1 5.5 -29.5Z"/></g>`;
+ const worker=(a,b,t,cls,hammer,extra)=>{
+  const S=P(a[0],a[1],a[2]),E=b?P(b[0],b[1],b[2]):S;
+  return `<g transform="translate(${S[0].toFixed(1)} ${S[1].toFixed(1)})"><g class="walkg" style="--dx:${(E[0]-S[0]).toFixed(1)}px;--dy:${(E[1]-S[1]).toFixed(1)}px;--t:${t}s"><ellipse class="shadow" cx="0" cy="1" rx="8" ry="2.6"/><g transform="scale(.9)">${W(cls,hammer)}${extra||''}</g></g></g>`;
+ };
+ const sparks='<circle class="spark" cx="14" cy="-12" r="1.8"/><circle class="spark" cx="14" cy="-12" r="1.5"/><circle class="spark" cx="14" cy="-12" r="1.2"/>';
+ h+=worker([4.35,1.3,2.2],[4.35,3.7,2.2],6,'',false);
+ h+=worker([5.3,2.7,0],null,1,'still hammer',true,sparks);
+ h+=worker([.2,5.6,0],[3.4,5.6,0],8,'carry',false,'<line class="beam" x1="-17" y1="-35" x2="17" y2="-16"/>');
+ h+=worker([6.6,1.6,0],[6.6,4.8,0],9,'',false);
+ h+=worker([1.2,6.3,0],[1.2,6.3,0],1,'still',false);
+ document.getElementById('site').innerHTML=h;
+
+ /* ---------- floating dust ---------- */
+ if(!rm){const d=document.getElementById('dust');for(let i=0;i<28;i++){const e=document.createElement('i');e.style.left=Math.random()*100+'%';e.style.animationDuration=(8+Math.random()*10)+'s';e.style.animationDelay=(-Math.random()*14)+'s';const s=2+Math.random()*3;e.style.width=e.style.height=s+'px';d.appendChild(e);}}
+
+ /* ---------- 3D tilt with pointer ---------- */
+ const tilt=document.getElementById('tilt');
+ if(!rm){window.addEventListener('pointermove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;tilt.style.setProperty('--ry',(x*22)+'deg');tilt.style.setProperty('--rx',(-y*14)+'deg');},{passive:true});}
+
+ /* ---------- reveal on scroll ---------- */
+ const els=document.querySelectorAll('.reveal');
+ if('IntersectionObserver' in window&&!rm){const io=new IntersectionObserver(en=>en.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.15});els.forEach(e=>io.observe(e));}
+ else els.forEach(e=>e.classList.add('in'));
+})();
+</script>
+</body>
+</html>
